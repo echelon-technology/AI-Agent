@@ -41,3 +41,5 @@ if verbose:
 	print(f'User prompt: {prompt}')
 	print(f'Prompt tokens: {response.usage_metadata.prompt_token_count}')
 	print(f'Response tokens: {response.usage_metadata.candidates_token_count}')
+
+	
