@@ -24,10 +24,10 @@ def write_file(working_directory, file_path, content):
 		os.makedirs(parent_dir, exist_ok=True)
 
 		# Write (overwrite) file content
-        with open(abs_file_path, "w", encoding="utf-8") as f:
-            f.write(content)
+		with open(abs_file_path, "w", encoding="utf-8") as f:
+			f.write(content)
 
-        return f'Successfully wrote to "{file_path}" ({len(content)} characters written)'
+		return f'Successfully wrote to "{file_path}" ({len(content)} characters written)'
 
 	except Exception as e:
 		return f'Error: {str(e)} - checking file access and validity'
