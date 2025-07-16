@@ -2,9 +2,10 @@ import os
 import sys
 
 
-def get_files_info(working_directory, directory=None):
+def get_files_info(directory=None):  # working_directory,
 
 	try:
+		working_directory = '/Users/nik/workspace/github.com/echelon-technology/AI-Agent'
 		abs_working_dir = os.path.abspath(working_directory)
 
 		if os.path.isabs(directory):

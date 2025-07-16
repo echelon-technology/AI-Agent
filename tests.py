@@ -9,7 +9,7 @@ from functions.run_python_file import run_python_file as runpy
 # print(wf("calculator", "/tmp/temp.txt", "this should not be allowed"))
 
 # Run Python file tests
-print(runpy("calculator", "main.py"))
-print(runpy("calculator", "tests.py"))
-print(runpy("calculator", "../main.py"))
-print(runpy("calculator", "nonexistent.py"))
+# print(runpy("calculator", "main.py"))
+# print(runpy("calculator", "tests.py"))
+# print(runpy("calculator", "../main.py"))
+# print(runpy("calculator", "nonexistent.py"))
